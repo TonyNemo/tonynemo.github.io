@@ -5,13 +5,6 @@
   font-display: swap;
 }
 
-@font-face {
-  font-family: "Noto Serif SC";
-  src: url("assets/name.woff2") format("woff2");
-  font-weight: 700;
-  font-display: swap;
-}
-
 :root {
   --paper: #fdfdfb;
   --ink: #1b1b1d;
@@ -49,13 +42,8 @@ a:hover { text-decoration: underline; text-underline-offset: .24em; }
 img { display: block; max-width: 100%; height: auto; }
 
 header { display: grid; grid-template-columns: 1fr auto; align-items: center; margin-bottom: 55px; }
-.name { display: inline-flex; align-items: baseline; gap: 20px; width: fit-content; }
+.name { display: block; width: fit-content; font: 475 54px/1.1 Newsreader, Georgia, serif; letter-spacing: -.045em; }
 .name:hover { color: inherit; text-decoration: none; }
-.name [lang="zh-CN"] { font: 700 47px/1.25 "Noto Serif SC", "Songti SC", serif; }
-.name [lang="en"] { font: 435 36px/1.15 Newsreader, Georgia, serif; letter-spacing: -.04em; }
-html:lang(en) .name { flex-direction: row-reverse; }
-html:lang(en) .name [lang="en"] { font-size: 52px; }
-html:lang(en) .name [lang="zh-CN"] { font-size: 30px; }
 .settings { display: flex; margin-right: -10px; }
 .settings button {
   background: none;
@@ -132,13 +120,7 @@ time { color: var(--text); font-size: 14px; font-variant-numeric: tabular-nums; 
 @media (max-width: 640px) {
   body { margin-block: 42px 56px; }
   header { margin-bottom: 42px; }
-  .name, html:lang(en) .name { align-items: flex-start; gap: 8px; flex-direction: column; }
-  html:lang(en) .name { flex-direction: column-reverse; }
-  .name [lang="zh-CN"] { font-size: 38px; }
-  .name [lang="en"] { font-size: 28px; }
-  html:lang(en) .name [lang="en"] { font-size: min(9.8vw, 42px); }
-  html:lang(en) .name [lang="zh-CN"] { font-size: 23px; }
-  .settings { align-self: start; }
+  .name { font-size: min(11vw, 44px); }
   nav { margin-top: 14px; gap: 20px; font-size: 15px; }
   .section-title { font-size: 19px; }
   .paper { grid-template-columns: 1fr; gap: 4px; padding-block: 18px; }

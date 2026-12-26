@@ -12,20 +12,20 @@
   <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="杨云翊 · Blog">
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="{{ site.title }} · Blog">
   <link rel="icon" href="/assets/cat.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/style.css?v={{ site.time | date: '%s' }}">
   <script>
     document.documentElement.lang = localStorage.lang || (navigator.language.startsWith('zh') ? 'zh-CN' : 'en')
     document.documentElement.dataset.theme = localStorage.theme || 'light'
   </script>
-  <script src="/site.js" defer></script>
+  <script src="/site.js?v={{ site.time | date: '%s' }}" defer></script>
 </head>
 <body>
   <header>
     {% if page.url == "/" %}<h1>{% endif %}
-    <a class="name" href="/"><span lang="zh-CN">杨云翊</span><span lang="en">Yunyi Yang</span></a>
+    <a class="name" href="/" lang="en">{{ site.title }}</a>
     {% if page.url == "/" %}</h1>{% endif %}
     <div class="settings">
       <button id="language" type="button" aria-label="切换语言 / Switch language"><span data-en="中文">EN</span></button>

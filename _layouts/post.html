@@ -5,7 +5,7 @@ layout: default
   <a href="/blog/" class="back"><span aria-hidden="true">←</span><span data-en="All posts">全部文章</span></a>
   <div lang="{{ page.lang }}">
     <h1>{{ page.title | escape }}</h1>
-    <p class="byline">Yunyi Yang · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y.%m.%d" }}</time></p>
+    <p class="byline">{{ site.title }} · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y.%m.%d" }}</time></p>
     <div class="prose">{{ content }}</div>
   </div>
 </article>

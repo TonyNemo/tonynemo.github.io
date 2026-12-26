@@ -1,4 +1,4 @@
-# 杨云翊 · Yunyi Yang
+# Yunyi Yang
 
 [主页](https://tonynemo.github.io/) · [技术博客](https://tonynemo.github.io/blog/) · [RSS](https://tonynemo.github.io/feed.xml)
 
@@ -23,8 +23,8 @@ description: "一两句话简介，用于博客列表和 RSS。"
 
 ## 维护主页
 
-姓名和主页链接在 [_layouts/default.html](_layouts/default.html)，论文在 [_data/papers.yml](_data/papers.yml)，页面模板在 [_layouts](_layouts)。GitHub Pages 从 `main` 的根目录构建。已安装 Jekyll 3.10 和 kramdown-parser-gfm 时可运行 `jekyll serve` 本地预览。
+姓名在 [_config.yml](_config.yml)，主页链接在 [_layouts/default.html](_layouts/default.html)，论文在 [_data/papers.yml](_data/papers.yml)。GitHub Pages 从 `main` 的根目录构建。已安装 Jekyll 3.10 和 kramdown-parser-gfm 时可运行 `jekyll serve` 本地预览。
 
 ## 字体
 
-[Newsreader](assets/newsreader-OFL.txt) 和 [Noto Serif SC](assets/notoserifsc-OFL.txt) 使用 SIL Open Font License。中文姓名使用 Google Fonts 提供的三字子集。
+[Newsreader](assets/newsreader-OFL.txt) 使用 SIL Open Font License。
