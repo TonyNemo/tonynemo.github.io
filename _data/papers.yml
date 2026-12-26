@@ -1,20 +1,61 @@
+- title: "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements"
+  year: 2026
+  venue: arXiv
+  url: https://arxiv.org/abs/2612.41291
+  pdf: https://arxiv.org/pdf/2612.41291
+  project: https://3dgameagentbench.github.io/
+  code: https://github.com/suyoumo/3DGameAgentBench
+  bib: https://arxiv.org/bibtex/2612.41291
+
 - title: "Open Rubric System: Scaling Reinforcement Learning with Pairwise Adaptive Rubric"
-  venue: EMNLP 2026 · Industry Track
-  authors: Wen Wang, Ruipeng Jia, Yunyi Yang, Yuxin Wu, Yongbo Gai, Siyuan Tao, Mengyu Zhou, Jianhe Lin, Xiaoxi Jiang, Guanjun Jiang
-  zh: OpenRS 根据两个回答的差异生成评判标准，逐条比较，再把结果用于强化学习。人可以直接查看和修改这些标准。
-  en: OpenRS builds a rubric around the differences between two answers. It compares them criterion by criterion and uses the result as a reward. People can inspect and edit the rules.
+  year: 2026
+  venue: EMNLP Industry Track
   url: https://aclanthology.org/2026.emnlp-industry.89/
   pdf: https://aclanthology.org/2026.emnlp-industry.89.pdf
   code: https://github.com/Qwen-Applications/OpenRS
   bib: https://aclanthology.org/2026.emnlp-industry.89.bib
-  image: rubric
 
 - title: "Writing-Zero: Bridge the Gap Between Non-verifiable Tasks and Verifiable Rewards"
-  venue: arXiv 2025
-  authors: Ruipeng Jia, Yunyi Yang, Yongbo Gai, Kai Luo, Shihao Huang, Jianhe Lin, Xiaoxi Jiang, Guanjun Jiang
-  zh: 同一个题目可以有很多种好写法。Writing-Zero 从模型生成的几篇草稿里选一篇作参照，按写作原则两两比较，让模型从反馈中改进写作。
-  en: Many drafts can answer the same writing prompt well. Writing-Zero picks one draft from the model’s own samples as a reference and uses pairwise critiques to improve the model’s writing.
+  year: 2025
+  venue: arXiv
   url: https://arxiv.org/abs/2506.00103
   pdf: https://arxiv.org/pdf/2506.00103
   bib: https://arxiv.org/bibtex/2506.00103
-  image: writing
+
+- title: "Compound Aspect Extraction by Augmentation and Constituency Lattice"
+  year: 2023
+  venue: IEEE Transactions on Affective Computing
+  url: https://doi.org/10.1109/TAFFC.2022.3161683
+  bib: https://api.crossref.org/works/10.1109/TAFFC.2022.3161683/transform/application/x-bibtex
+
+- title: "UBARv2: Towards Mitigating Exposure Bias in Task-Oriented Dialogs"
+  year: 2022
+  venue: arXiv
+  url: https://arxiv.org/abs/2209.07239
+  pdf: https://arxiv.org/pdf/2209.07239
+  code: https://github.com/dingdingtom/UBARv2
+  bib: https://arxiv.org/bibtex/2209.07239
+
+- title: "UBAR: Towards Fully End-to-End Task-Oriented Dialog System with GPT-2"
+  year: 2021
+  venue: AAAI
+  url: https://doi.org/10.1609/aaai.v35i16.17674
+  pdf: https://arxiv.org/pdf/2012.03539
+  code: https://github.com/TonyNemo/UBAR-MultiWOZ
+  bib: https://api.crossref.org/works/10.1609/aaai.v35i16.17674/transform/application/x-bibtex
+
+- title: "Constituency Lattice Encoding for Aspect Term Extraction"
+  year: 2020
+  venue: COLING
+  url: https://aclanthology.org/2020.coling-main.73/
+  pdf: https://aclanthology.org/2020.coling-main.73.pdf
+  code: https://github.com/leekum2018/CLE4ATE
+  bib: https://aclanthology.org/2020.coling-main.73.bib
+
+- title: "Relational Graph Attention Network for Aspect-based Sentiment Analysis"
+  year: 2020
+  venue: ACL
+  url: https://aclanthology.org/2020.acl-main.295/
+  pdf: https://aclanthology.org/2020.acl-main.295.pdf
+  code: https://github.com/shenwzh3/RGAT-ABSA
+  bib: https://aclanthology.org/2020.acl-main.295.bib

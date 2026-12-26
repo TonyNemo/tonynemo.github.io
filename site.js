@@ -23,14 +23,3 @@ theme.addEventListener('click', () => {
   localStorage.theme = root.dataset.theme
   theme.setAttribute('aria-pressed', dark)
 })
-
-function updateNavigation() {
-  const active = location.pathname === '/' ? (location.hash === '#papers' ? '/#papers' : '/') : '/blog/'
-  for (const link of document.querySelectorAll('nav a')) {
-    if (link.getAttribute('href') === active) link.setAttribute('aria-current', 'location')
-    else link.removeAttribute('aria-current')
-  }
-}
-
-updateNavigation()
-window.addEventListener('hashchange', updateNavigation)

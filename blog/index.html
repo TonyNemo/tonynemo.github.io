@@ -5,8 +5,8 @@ description: 杨云翊的技术博客。Yunyi Yang’s technical blog.
 ---
 <section class="blog">
   <div class="section-title">
-    <h1 class="section-heading"><svg aria-hidden="true"><use href="#spark"/></svg><span data-en="Blog">技术博客</span></h1>
-    <a href="/feed.xml" class="feed"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="5" cy="19" r="1.5" fill="currentColor"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/></svg>RSS</a>
+    <h1 data-en="Blog">技术博客</h1>
+    <a href="/feed.xml" class="feed">RSS</a>
   </div>
   {% for post in site.posts %}
     <article class="entry" lang="{{ post.lang }}">
@@ -15,9 +15,6 @@ description: 杨云翊的技术博客。Yunyi Yang’s technical blog.
       <p>{{ post.description | default: post.excerpt | strip_html | strip_newlines | truncate: 160 | escape }}</p>
     </article>
   {% else %}
-    <div class="empty">
-      <img src="/assets/notebook.svg" alt="" width="244" height="160">
-      <p data-en="No posts yet.">这里还没有文章。</p>
-    </div>
+    <p class="empty" data-en="No posts yet.">还没有发布文章。</p>
   {% endfor %}
 </section>
