@@ -1,0 +1,20 @@
+- title: "Open Rubric System: Scaling Reinforcement Learning with Pairwise Adaptive Rubric"
+  venue: EMNLP 2026 · Industry Track
+  authors: Wen Wang, Ruipeng Jia, Yunyi Yang, Yuxin Wu, Yongbo Gai, Siyuan Tao, Mengyu Zhou, Jianhe Lin, Xiaoxi Jiang, Guanjun Jiang
+  zh: OpenRS 根据两个回答的差异生成评判标准，逐条比较，再把结果用于强化学习。人可以直接查看和修改这些标准。
+  en: OpenRS builds a rubric around the differences between two answers. It compares them criterion by criterion and uses the result as a reward. People can inspect and edit the rules.
+  url: https://aclanthology.org/2026.emnlp-industry.89/
+  pdf: https://aclanthology.org/2026.emnlp-industry.89.pdf
+  code: https://github.com/Qwen-Applications/OpenRS
+  bib: https://aclanthology.org/2026.emnlp-industry.89.bib
+  image: rubric
+
+- title: "Writing-Zero: Bridge the Gap Between Non-verifiable Tasks and Verifiable Rewards"
+  venue: arXiv 2025
+  authors: Ruipeng Jia, Yunyi Yang, Yongbo Gai, Kai Luo, Shihao Huang, Jianhe Lin, Xiaoxi Jiang, Guanjun Jiang
+  zh: 同一个题目可以有很多种好写法。Writing-Zero 从模型生成的几篇草稿里选一篇作参照，按写作原则两两比较，让模型从反馈中改进写作。
+  en: Many drafts can answer the same writing prompt well. Writing-Zero picks one draft from the model’s own samples as a reference and uses pairwise critiques to improve the model’s writing.
+  url: https://arxiv.org/abs/2506.00103
+  pdf: https://arxiv.org/pdf/2506.00103
+  bib: https://arxiv.org/bibtex/2506.00103
+  image: writing

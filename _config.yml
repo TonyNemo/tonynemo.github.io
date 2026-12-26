@@ -1,0 +1,15 @@
+title: 杨云翊 · Yunyi Yang
+description: 杨云翊的个人主页和技术博客，关注大语言模型的奖励建模与强化学习。Yunyi Yang's research on reward modeling and reinforcement learning for LLMs.
+url: https://tonynemo.github.io
+timezone: Asia/Shanghai
+permalink: /blog/:title/
+future: false
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      lang: zh-CN
+exclude:
+  - README.md
