@@ -6,6 +6,16 @@
   project: https://3dgameagentbench.github.io/
   code: https://github.com/suyoumo/3DGameAgentBench
   bib: https://arxiv.org/bibtex/2612.41291
+  citation: |-
+    @misc{xiao20263dgameagentbenchevaluatingcodingagents,
+      title={3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements},
+      author={Yuanhang Xiao and Weijia Zhang and Qiyi Wang and Dongming Zhang and Zetao Lian and Ruiqi Chen and Yuhang Tian and Haozhe Wang and Haotian Ren and Honglin Lin and Huanxuan Liao and Zichen Xu and Xiatao Sun and Shuo Lu and Yunyi Yang and Juanxi Tian and Runkun Chen and Liyang Li and Jianyong Xia and Guangyue Peng and Cheng Yang and Fanjunduo Wei and Shijie Guo and Ellis Xu and Qiuhe Hong and Yanjie Liang and Chenxin Li and Ming Xu and Shubo Li and Zequn Xie and Haoyang Zhang and Guanyu Jiang and Qiliang Liang and Shuwen Xu and Haodong Li and Zhenheng Tang and Yanjun Zhao and Hao Wang and Xianpan Zhou and Dubing Chen and Zihan Wang and Weijie Wang and Pyuyi Chufeng Huang and Yifan Zhou and Hongbo Wang and Tianfu Wang and Hongshan Lin and Junwei He and Jianye Pang and Junyi Zhu and Yunhao Zhuang and Zenghao Guan and Wei Feng and Chunji Lv and Songhan Zuo and Xinyi Huang and Yuchen Li and Xiuyuan Zhu and Zihao Ji and Muzhen Cai and Siyuan Liang and Yuan Liu and Hao Wang and Haoning Xu and Xuanyi Liu and Junlong Li and Wenkui Yang and Yuzhe Zhang and Liyang Gao and Quan He and Siyuan Qiu and Juntao Li and Yupu Wang and Meng Liu and Ziyi Guo and Dehan Li and Jun Feng and Xiao Cui and Chenyue Wang and Junhao Shi and Bizhe Bai and Dongyang Chen and Jialin Zhang and Yuzheng Xu and Yifan Jiang and Jiehang Zhong and Diandian Zhang and Donghao Zhou and Yanzhe Liang and Chen Huang and Yucong Sun and Haojie Hu and Youxin Jiang},
+      year={2026},
+      eprint={2612.41291},
+      archivePrefix={arXiv},
+      primaryClass={cs.SE},
+      url={https://arxiv.org/abs/2612.41291}
+    }
 
 - title: "Open Rubric System: Scaling Reinforcement Learning with Pairwise Adaptive Rubric"
   year: 2026
@@ -14,6 +24,21 @@
   pdf: https://aclanthology.org/2026.emnlp-industry.89.pdf
   code: https://github.com/Qwen-Applications/OpenRS
   bib: https://aclanthology.org/2026.emnlp-industry.89.bib
+  citation: |-
+    @inproceedings{wang-etal-2026-open,
+      title = "Open Rubric System: Scaling Reinforcement Learning with Pairwise Adaptive Rubric",
+      author = "Wang, Wen and Jia, Ruipeng and Yang, Yunyi and Wu, Yuxin and Gai, Yongbo and Tao, Siyuan and Zhou, Mengyu and Lin, Jianhe and Jiang, Xiaoxi and Jiang, Guanjun",
+      editor = "Atanasova, Pepa and Haffari, Gholamreza and Wang, Minghan",
+      booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: Industry Track",
+      month = oct,
+      year = "2026",
+      address = "Budapest, Hungary",
+      publisher = "Association for Computational Linguistics",
+      url = "https://aclanthology.org/2026.emnlp-industry.89/",
+      doi = "10.18653/2026.emnlp-industry.89",
+      pages = "1501--1530",
+      ISBN = "979-8-89176-460-6"
+    }
 
 - title: "Writing-Zero: Bridge the Gap Between Non-verifiable Tasks and Verifiable Rewards"
   year: 2025
@@ -21,12 +46,37 @@
   url: https://arxiv.org/abs/2506.00103
   pdf: https://arxiv.org/pdf/2506.00103
   bib: https://arxiv.org/bibtex/2506.00103
+  citation: |-
+    @misc{jia2025writingzerobridgegapnonverifiable,
+      title={Writing-Zero: Bridge the Gap Between Non-verifiable Tasks and Verifiable Rewards},
+      author={Ruipeng Jia and Yunyi Yang and Yongbo Gai and Kai Luo and Shihao Huang and Jianhe Lin and Xiaoxi Jiang and Guanjun Jiang},
+      year={2025},
+      eprint={2506.00103},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2506.00103}
+    }
 
 - title: "Compound Aspect Extraction by Augmentation and Constituency Lattice"
   year: 2023
   venue: IEEE Transactions on Affective Computing
   url: https://doi.org/10.1109/TAFFC.2022.3161683
   bib: https://api.crossref.org/works/10.1109/TAFFC.2022.3161683/transform/application/x-bibtex
+  citation: |-
+    @article{Quan_2023,
+      title={Compound Aspect Extraction by Augmentation and Constituency Lattice},
+      volume={14},
+      ISSN={2371-9850},
+      url={http://dx.doi.org/10.1109/TAFFC.2022.3161683},
+      DOI={10.1109/taffc.2022.3161683},
+      number={3},
+      journal={IEEE Transactions on Affective Computing},
+      publisher={Institute of Electrical and Electronics Engineers (IEEE)},
+      author={Quan, Xiaojun and Min, Zhengcheng and Li, Kun and Yang, Yunyi},
+      year={2023},
+      month=jul,
+      pages={2323--2335}
+    }
 
 - title: "UBARv2: Towards Mitigating Exposure Bias in Task-Oriented Dialogs"
   year: 2022
@@ -35,6 +85,16 @@
   pdf: https://arxiv.org/pdf/2209.07239
   code: https://github.com/dingdingtom/UBARv2
   bib: https://arxiv.org/bibtex/2209.07239
+  citation: |-
+    @misc{yang2022ubarv2mitigatingexposurebias,
+      title={UBARv2: Towards Mitigating Exposure Bias in Task-Oriented Dialogs},
+      author={Yunyi Yang and Hong Ding and Qingyi Liu and Xiaojun Quan},
+      year={2022},
+      eprint={2209.07239},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2209.07239}
+    }
 
 - title: "UBAR: Towards Fully End-to-End Task-Oriented Dialog System with GPT-2"
   year: 2021
@@ -43,6 +103,21 @@
   pdf: https://arxiv.org/pdf/2012.03539
   code: https://github.com/TonyNemo/UBAR-MultiWOZ
   bib: https://api.crossref.org/works/10.1609/aaai.v35i16.17674/transform/application/x-bibtex
+  citation: |-
+    @article{Yang_2021,
+      title={UBAR: Towards Fully End-to-End Task-Oriented Dialog System with GPT-2},
+      volume={35},
+      ISSN={2159-5399},
+      url={http://dx.doi.org/10.1609/aaai.v35i16.17674},
+      DOI={10.1609/aaai.v35i16.17674},
+      number={16},
+      journal={Proceedings of the AAAI Conference on Artificial Intelligence},
+      publisher={Association for the Advancement of Artificial Intelligence (AAAI)},
+      author={Yang, Yunyi and Li, Yunhao and Quan, Xiaojun},
+      year={2021},
+      month=may,
+      pages={14230--14238}
+    }
 
 - title: "Constituency Lattice Encoding for Aspect Term Extraction"
   year: 2020
@@ -51,6 +126,20 @@
   pdf: https://aclanthology.org/2020.coling-main.73.pdf
   code: https://github.com/leekum2018/CLE4ATE
   bib: https://aclanthology.org/2020.coling-main.73.bib
+  citation: |-
+    @inproceedings{yang-etal-2020-constituency,
+      title = "Constituency Lattice Encoding for Aspect Term Extraction",
+      author = "Yang, Yunyi and Li, Kun and Quan, Xiaojun and Shen, Weizhou and Su, Qinliang",
+      editor = "Scott, Donia and Bel, Nuria and Zong, Chengqing",
+      booktitle = "Proceedings of the 28th International Conference on Computational Linguistics",
+      month = dec,
+      year = "2020",
+      address = "Barcelona, Spain (Online)",
+      publisher = "International Committee on Computational Linguistics",
+      url = "https://aclanthology.org/2020.coling-main.73/",
+      doi = "10.18653/v1/2020.coling-main.73",
+      pages = "844--855"
+    }
 
 - title: "Relational Graph Attention Network for Aspect-based Sentiment Analysis"
   year: 2020
@@ -59,3 +148,17 @@
   pdf: https://aclanthology.org/2020.acl-main.295.pdf
   code: https://github.com/shenwzh3/RGAT-ABSA
   bib: https://aclanthology.org/2020.acl-main.295.bib
+  citation: |-
+    @inproceedings{wang-etal-2020-relational,
+      title = "Relational Graph Attention Network for Aspect-based Sentiment Analysis",
+      author = "Wang, Kai and Shen, Weizhou and Yang, Yunyi and Quan, Xiaojun and Wang, Rui",
+      editor = "Jurafsky, Dan and Chai, Joyce and Schluter, Natalie and Tetreault, Joel",
+      booktitle = "Proceedings of the 58th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics",
+      month = jul,
+      year = "2020",
+      address = "Online",
+      publisher = "Association for Computational Linguistics",
+      url = "https://aclanthology.org/2020.acl-main.295/",
+      doi = "10.18653/v1/2020.acl-main.295",
+      pages = "3229--3238"
+    }

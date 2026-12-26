@@ -25,6 +25,8 @@ description: "一两句话简介，用于博客列表和 RSS。"
 
 姓名在 [_config.yml](_config.yml)，主页链接在 [_layouts/default.html](_layouts/default.html)，论文在 [_data/papers.yml](_data/papers.yml)。GitHub Pages 从 `main` 的根目录构建。已安装 Jekyll 3.10 和 kramdown-parser-gfm 时可运行 `jekyll serve` 本地预览。
 
+新增论文时，在 `_data/papers.yml` 按展示顺序插入条目。把原始 BibTeX 链接写入 `bib`，把对应引用全文粘贴到 `citation` 下方并保留缩进。年份筛选和篇数会随列表自动更新。
+
 ## 字体
 
 [Newsreader](assets/newsreader-OFL.txt) 使用 SIL Open Font License。

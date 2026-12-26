@@ -2,18 +2,38 @@
 layout: default
 ---
 <section id="papers" aria-labelledby="papers-title">
-  <h2 id="papers-title" class="section-title" data-en="Selected papers">代表论文</h2>
+  <div class="section-title">
+    <h2 id="papers-title"><span data-en="Selected papers">代表论文</span><output for="year">{{ site.data.papers | size }}</output></h2>
+    <label class="filter">
+      <select id="year" aria-label="按年份筛选 / Filter by year">
+        <option value="" data-en="All years">全部年份</option>
+        {% assign years = site.data.papers | map: "year" | uniq | sort | reverse %}
+        {% for year in years %}<option>{{ year }}</option>{% endfor %}
+      </select>
+      <svg aria-hidden="true"><use href="#down"/></svg>
+    </label>
+  </div>
   {% for paper in site.data.papers %}
     <article class="paper">
       <time datetime="{{ paper.year }}">{{ paper.year }}</time>
       <div>
-        <h3 lang="en"><a href="{{ paper.url }}">{{ paper.title | escape }}</a></h3>
+        <h3 lang="en"><a href="{{ paper.url }}">{{ paper.title | escape }}<svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
         <div class="resources">
           <span>{{ paper.venue }}</span>
           {% if paper.pdf %}<a href="{{ paper.pdf }}">PDF</a>{% else %}<a href="{{ paper.url }}">DOI</a>{% endif %}
           {% if paper.project %}<a href="{{ paper.project }}" data-en="Project">项目主页</a>{% endif %}
           {% if paper.code %}<a href="{{ paper.code }}" data-en="Code">代码</a>{% endif %}
-          <a href="{{ paper.bib }}">BibTeX</a>
+          <button class="cite" type="button" aria-expanded="false" aria-controls="bib-{{ forloop.index }}">BibTeX<svg aria-hidden="true"><use href="#down"/></svg></button>
+        </div>
+        <div class="citation" id="bib-{{ forloop.index }}" hidden>
+          <div class="cite-tools">
+            <a href="{{ paper.bib }}"><span data-en="Original BibTeX">原始引用</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <button class="copy" type="button" aria-live="polite">
+              <svg aria-hidden="true"><use href="#copy"/></svg><span data-en="Copy">复制</span>
+              <svg aria-hidden="true"><use href="#tick"/></svg><span data-en="Copied">已复制</span>
+            </button>
+          </div>
+          <pre tabindex="0"><code>{{ paper.citation | escape }}</code></pre>
         </div>
       </div>
     </article>
