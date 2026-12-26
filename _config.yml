@@ -13,3 +13,5 @@ defaults:
       lang: zh-CN
 exclude:
   - README.md
+  - AGENTS.md
+  - docs/typography.md
